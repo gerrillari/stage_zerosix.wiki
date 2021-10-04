@@ -1,0 +1,13 @@
+# Carnet de bord
+
+### Jour 1. Lundi 4 octobre 2021
+
+* Via Google Meet, participation à une réunion que l'équipe technique réalise chaque lundi et jeudi matin pour décider les implémentations à faire dans la semaine et le travail réalisé jusqu'à présent.
+* L'équipe technique est composé par Arthur, Nicolas et Geoffrey qui sont les développeurs Full-Stack, par Sara qui est la design graphique et Joris qui est le chef technique.
+* Joris il a pris un moment pour m'expliquer quelques détails à tenir compte pour me préparer pour le stage :
+   * Django : savoir lancer le serveur, fonctionnement et comment il se combine avec VueJS
+   * VueJS : il y aura une formation bref prévu avec Geoffrey et Nicolas, comment il s'intègre avec GraphQL (savoir faire des requêtes et des mutations avec la bdd)
+   * Asana : l'application web qu'ils utilisent pour organiser le travail
+* Dans la journée j'ai préparé la documentation technique qui pourra m'être utile pendant le stage comme la doc officielle, des tutoriels et des articles sur les technologies utilisées à zerosix et plus précisément celles que je serai emmené à utiliser (Front : VueJS, Back : Django, SQL : GraphQL, Server : AWS, BDD : PostgreSQL et PostGIS, Carto : Leaflet, OpenLayers, Carto, Mapbox, Design : SCSS). Pour la partie Carto je dois mener un travail de recherche sur les librairies JS qui font du mapping, comment fonctionne l'ensemble AWS-PostgreSQL-PostGIS
+* Aussi, j'ai commencé à lire la doc pour la partie Carto : choix des librairies JS
+
