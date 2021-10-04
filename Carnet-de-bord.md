@@ -1,5 +1,3 @@
-# Carnet de bord
-
 ### Jour 1. Lundi 4 octobre 2021
 
 * Via Google Meet, participation à une réunion que l'équipe technique réalise chaque lundi et jeudi matin pour décider les implémentations à faire dans la semaine et le travail réalisé jusqu'à présent.
