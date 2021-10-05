@@ -1,10 +1,12 @@
-Installation Django
+## Installation Django
 
-Dans kali : 
+### Dans kali : 
 
-`docker pull django`
+`$ docker pull django` DEPRECATED
 
-`docker run -dti --name django -p 8000:8000 django:latest`
+Au lieu utiliser python `$ docker pull python`
 
-Dans VSCode : 
+`$ docker run -dti --name python38 python:3.8-slim-buster`
+
+### Dans VSCode : 
 
