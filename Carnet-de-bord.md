@@ -7,5 +7,9 @@
    * VueJS : il y aura une formation bref prévu avec Geoffrey et Nicolas, comment il s'intègre avec GraphQL (savoir faire des requêtes et des mutations avec la bdd)
    * Asana : l'application web qu'ils utilisent pour organiser le travail
 * Dans la journée j'ai préparé la documentation technique qui pourra m'être utile pendant le stage comme la doc officielle, des tutoriels et des articles sur les technologies utilisées à zerosix et plus précisément celles que je serai emmené à utiliser (Front : VueJS, Back : Django, SQL : GraphQL, Server : AWS, BDD : PostgreSQL et PostGIS, Carto : Leaflet, OpenLayers, Carto, Mapbox, Design : SCSS). Pour la partie Carto je dois mener un travail de recherche sur les librairies JS qui font du mapping, comment fonctionne l'ensemble AWS-PostgreSQL-PostGIS
-* Aussi, j'ai commencé à lire la doc pour la partie Carto : choix des librairies JS
+* Aussi, j'ai commencé à lire la doc pour la partie Carto : choix des librairies JS (surtout comparer Leaflet, OpenLayers et Mapbox GL)
+
+### Jour 2. Mardi 5 octobre 2021
+
+* Installation et test de VueJS + création guide dans la wiki
 
