@@ -11,6 +11,8 @@
 
 ### Jour 2. Mardi 5 octobre 2021
 
-* Installation et test de VueJS + création guide dans la wiki
-* Installation et test de Python (Django) + création guide da la wiki
+* Lecture, installation et test de VueJS + création guide dans la wiki
+   * Création projet + lancement server
+* Lecture, installation et test de Python (Django) + création guide da la wiki
+   * Création projet Django + création app + lancement server 
 
