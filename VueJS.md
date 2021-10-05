@@ -10,4 +10,4 @@
 
 * Lancement de l'app Vue `$ npm run serve`
 
-> Si des erreurs, petit rappel : `npm install` afin de faire une mise à jour de node_modules
+> Si des erreurs, petit rappel : on supprime node_modules et on run `npm install`
