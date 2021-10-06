@@ -11,8 +11,14 @@
 
 ### Jour 2. Mardi 5 octobre 2021
 
-* Lecture, installation et test de VueJS + création guide dans la wiki
+* Lecture, installation et test basique de VueJS + création guide dans la wiki
    * Création projet + lancement server
-* Lecture, installation et test de Python (Django) + création guide da la wiki
-   * Création projet Django + création app + lancement server 
+* Par priorisation de savoir lancer un serveur Django : lecture, installation et test de Python [Django](https://code.visualstudio.com/docs/python/tutorial-django) + création guide dans la wiki
+   * Création projet Django + création app + lancement server
+
+### Jour 3. Mercredi 6 octobre 2021
+
+* Continuation avec les test Python : finir le [tutoriel](https://code.visualstudio.com/docs/python/tutorial-django) + alimenter la wiki
+* Une fois fini le tutoriel Django, reprise avec les tests dans VueJS
+* Lire sur la partie server AWS + PostgreSQL + PostGIS
 
