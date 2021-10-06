@@ -14,3 +14,7 @@ Installer l'extension Python [Pas à pas](https://code.visualstudio.com/docs/pyt
 
 Installer Django [Pas à pas](https://code.visualstudio.com/docs/python/tutorial-django)
 
+Bugs
+
+SI la bdd ne veut pas s'ouvrir -> dans les options de VSCode changer "sqlite.logLevel":"DEBUG" 
+
