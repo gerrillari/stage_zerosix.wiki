@@ -15,6 +15,7 @@
    * Création projet + lancement server
 * Par priorisation de savoir lancer un serveur Django : lecture, installation et test de Python [Django](https://code.visualstudio.com/docs/python/tutorial-django) + création guide dans la wiki
    * Création projet Django + création app + lancement server
+* Réunion de présentation bilan de zerosix (projet participés, etc.)
 
 ### Jour 3. Mercredi 6 octobre 2021
 
@@ -22,6 +23,7 @@
 
 ### Jour 4. Jeudi 7 octobre 2021
 
+* Réunion de l'équipe technique, comme chaque lundi et jeudi
 * Finir le tutoriel Django
 * Une fois fini le tutoriel Django, reprise avec les tests dans VueJS
 * Lire sur la partie server AWS + PostgreSQL + PostGIS
