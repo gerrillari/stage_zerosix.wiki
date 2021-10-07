@@ -1,5 +1,8 @@
-# Technologies
+### Librairies JS (à choisir)
+Leaflet, OpenLayers, Mapbox GL
 
-* Librairies JS : Leaflet, OpenLayers
-* Fonds de carte : Mapbox, OSM, Carto
-* BDD : PostgreSQL + PostGIS
+### Fonds de carte (à choisir)
+Mapbox, OSM, Carto
+
+### BDD
+PostgreSQL + PostGIS
