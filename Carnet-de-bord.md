@@ -19,12 +19,12 @@
 
 ### Jour 3. Mercredi 6 octobre 2021
 
-* Continuation avec les test Python : continuer le [tutoriel](https://code.visualstudio.com/docs/python/tutorial-django) + alimenter la wiki
+* Continuation avec les test Python : continuation du [tutoriel](https://code.visualstudio.com/docs/python/tutorial-django) + alimenter la wiki
 
 ### Jour 4. Jeudi 7 octobre 2021
 
 * Réunion de l'équipe technique, comme chaque lundi et jeudi
-* Finir le tutoriel Django
-* Une fois fini le tutoriel Django, reprise avec les tests dans VueJS
-* Lire sur la partie server AWS + PostgreSQL + PostGIS
+* Mise en place de mon espace de travail : bureau et pc
+* Installation de VS Code, invitation à Slack, invitation au GitHub du projet et suivi tutoriel pour installer le nécessaire pour travailler
+
 
