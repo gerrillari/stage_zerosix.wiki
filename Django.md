@@ -11,10 +11,16 @@ Au lieu utiliser python `$ docker pull python`
 ### Dans VSCode : 
 
 Installer l'extension Python [Pas à pas](https://code.visualstudio.com/docs/python/python-tutorial)
+* Installer python dans le pc : v3.8
+* Installer python dans VS Code : v3.8
 
-Installer Django [Pas à pas](https://code.visualstudio.com/docs/python/tutorial-django)
+Installer Django dans VS Code [Pas à pas](https://code.visualstudio.com/docs/python/tutorial-django)
 
-Bugs
+### Bugs
 
-SI la bdd ne veut pas s'ouvrir -> dans les options de VSCode changer "sqlite.logLevel":"DEBUG" 
+Si la bdd ne veut pas s'ouvrir -> dans les options de VSCode changer "sqlite.logLevel":"DEBUG" 
+
+### Commandes utiles
+
+* Lancer un server : `$ python manage.py runserver` et si port particulier, rajouter le n° à la fin
 
