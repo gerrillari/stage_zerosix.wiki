@@ -26,5 +26,16 @@
 * Réunion de l'équipe technique, comme chaque lundi et jeudi
 * Mise en place de mon espace de travail : bureau et pc
 * Installation de VS Code, invitation à Slack, invitation au GitHub du projet et suivi tutoriel pour installer le nécessaire pour travailler
+* Les pas suivis : 
+  * Téléchargement de VS Code
+  * Installation extensions : Git Extension Pack, Git Graph, GitHub Pull Requests and Issues, Django, Python, Markdown Preview Enhanced (afin de lire les Readme proprement)
+  * [Installation](https://www.jcchouinard.com/install-git-in-vscode/) de GIT dans mon pc
+  * Création d'un espace de travail dans VS Code : Webmapping
+  * Connexion à mon GitHub dans VS Code
+  * Ouverture d'un terminal en Git Bash afin de pouvoir taper les commandes GIT si nécessaire
+  * Clone le projet zerosix et ouverture dans mon espace de travail Webmapping
+  * Création d'une nouvelle branche cloneMaster afin d'avoir le projet dans une branche différente à celle de master : git checkout -b cloneMaster
+  * Config de user.name et user.email dans le Git Bash pour pouvoir faire des commits
+  * Premier commit avec le clonage du projet
 
 
