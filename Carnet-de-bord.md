@@ -32,10 +32,17 @@
   * [Installation](https://www.jcchouinard.com/install-git-in-vscode/) de GIT dans mon pc
   * Création d'un espace de travail dans VS Code : Webmapping
   * Connexion à mon GitHub dans VS Code
-  * Ouverture d'un terminal en Git Bash afin de pouvoir taper les commandes GIT si nécessaire
   * Clone le projet zerosix et ouverture dans mon espace de travail Webmapping
-  * Création d'une nouvelle branche cloneMaster afin d'avoir le projet dans une branche différente à celle de master : git checkout -b cloneMaster
+  * Création d'une nouvelle branche cloneMaster afin d'avoir le projet dans une branche différente à celle de master : git checkout -b webmapping
   * Config de user.name et user.email dans le Git Bash pour pouvoir faire des commits
-  * Premier commit avec le clonage du projet
+
+### Jour 5. Vendredi 8 octobre 2021
+
+* Changement d'environnement de travail -> passage à travailler sous Ubuntu
+  * Suivi [tutoriel partition](https://lecrabeinfo.net/installer-ubuntu-20-04-lts-dual-boot-windows-10.html) 
+* Installation VS Code, clone du projet, création branche webmap et installation environnement de travail du projet (suivi tutoriel en interne : INSTALL.md + lancement serveur pour voir que cela fonctionne)
+* Correction du tutoriel sur ma branche et création pull request sur la branche preprod avec ces modifs
+* Lecture [Highcharts](https://www.highcharts.com/) afin de voir si on utilise cette libraire JS pour faire des cartes web interactives ou bien OpenLayers
+  
 
 
