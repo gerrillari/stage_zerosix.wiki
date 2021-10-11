@@ -47,7 +47,7 @@
 ### Jour 6. Lundi 11 octobre 2021
 
 * Lister les informations nécessaires pour réaliser la mission
-* Voir comment c'est structuré le projet : BUSINESS
+* Voir comment est structuré le projet : BUSINESS
 * Tester Highcharts (highmaps) pour vérifier toutes les fonctionnalités dont on a besoin (en théorie ça serait bon, mais il faudrait voir si c'est réellement ok)
   
 
