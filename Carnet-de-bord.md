@@ -43,6 +43,12 @@
 * Installation VS Code, clone du projet, création branche webmap et installation environnement de travail du projet (suivi tutoriel en interne : INSTALL.md + lancement serveur pour voir que cela fonctionne)
 * Correction du tutoriel sur ma branche et création pull request sur la branche preprod avec ces modifs
 * Lecture [Highcharts](https://www.highcharts.com/) afin de voir si on utilise cette libraire JS pour faire des cartes web interactives ou bien OpenLayers
+
+### Jour 6. Lundi 11 octobre 2021
+
+* Lister les informations nécessaires pour réaliser la mission
+* Voir comment c'est structuré le projet : BUSINESS
+* Tester Highcharts (highmaps) pour vérifier toutes les fonctionnalités dont on a besoin (en théorie ça serait bon, mais il faudrait voir si c'est réellement ok)
   
 
 
