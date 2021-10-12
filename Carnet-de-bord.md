@@ -28,7 +28,7 @@
 * Installation de VS Code, invitation à Slack, invitation au GitHub du projet et suivi tutoriel pour installer le nécessaire pour travailler
 * Les pas suivis : 
   * Téléchargement de VS Code
-  * Installation extensions : Git Extension Pack, Git Graph, GitHub Pull Requests and Issues, Django, Python, Markdown Preview Enhanced (afin de lire les Readme proprement)
+  * Installation extensions : Git Extension Pack, Git Graph, GitHub Pull Requests and Issues, Django, Python, Markdown Preview Enhanced (afin de lire les Readme proprement), Vue
   * [Installation](https://www.jcchouinard.com/install-git-in-vscode/) de GIT dans mon pc
   * Création d'un espace de travail dans VS Code : Webmapping
   * Connexion à mon GitHub dans VS Code
