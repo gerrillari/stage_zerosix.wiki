@@ -49,7 +49,13 @@
 * Réunion équipe technique : la partie des filtres essayer de la faire avec VueJS, création menu avec 3 onglets (entre lesquels Map), data avec 5 company (info filtres) et chaqu'une avec 10 stores (géoloc)
 * Lister les informations nécessaires pour réaliser la mission
 * Voir comment est structuré le projet : BUSINESS
-* Tester Highcharts (highmaps) pour vérifier toutes les fonctionnalités dont on a besoin (en théorie ça serait bon, mais il faudrait voir si c'est réellement ok)
+* Lecture sur Highcharts (highmaps) pour approfondir dans les fonctionnalités dont on a besoin (en théorie ça serait bon, mais il faudrait voir si c'est réellement ok)
+
+### Jour 7. Mardi 12 octobre 2021
+
+* Lecture sur Highmaps et test de certaines fonctionnalités
+* Rdv Geoffrey pour explication doutes sur l'organisation du code projet
+* Création branche vueMaps afin de créer component map, vue, etc. 
   
 
 
