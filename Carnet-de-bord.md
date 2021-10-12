@@ -60,6 +60,8 @@
 * Dans new_frontend>src>business>components création dossier displayMap  avec index.ts, style.scss, template.html et query.graphql = component qui affichera la carte, il faudra importer le module de highmaps
 * Dans new_frontend>src>business>components création dossier displayMapFilter  avec index.ts, style.scss, template.html et query.graphql = component qui affichera le menu avec les items pour réaliser le filtrage de la data qu'on veut afficher dans la carte
 * Dans new_frontend>zs_graphql>business ajouter un fichier maps_query.py, au même niveau que query.py qui contiendra le resolver (qui est le lien entre le front et le back, c'est la requête niveau backend, en Django qui fera appel à toutes les données dont j'ai besoin pour travailler et ce resolver sera appelé dans nos query de displayMap et displayMapFilter)
+* [Installation](https://github.com/highcharts/highcharts-vue#loading-maps) du module map dans le component StatsCard qui est dans new_frontend>src>common>components>StatsCard>index.ts : lancement commande `npm i @highcharts/map-collection` et ajout dans index.ts de `import * as HighchartsMapModule from 'highcharts/modules/map'` et appel du module `HighchartsMapModule(Highcharts)`, à voir s'il faudra toucher quelque. Lorsque je voudrai utiliser une carte de Highmaps, j'importerai dans mon component displayMap `import mapData from '@highcharts/map-collection/custom/world.geo.json'` et ferai appel `
+Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou les cartes qui me conviennent ou laisser celle-ci
   
 
 
