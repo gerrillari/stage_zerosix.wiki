@@ -53,9 +53,9 @@
 
 ### Jour 7. Mardi 12 octobre 2021
 
-* Lecture sur Highmaps et test de certaines fonctionnalités
-* Rdv Geoffrey pour explication doutes sur l'organisation du code projet
-* Création branche vueMaps afin de créer component map, vue, etc. 
+* Lecture sur Highmaps, VUe (components) et graphQL pour préparer rdv avec Geoffrey
+* Rdv Geoffrey pour explication doutes sur l'organisation du code projet (VueJS), requêtes (graphQL) et lui expliquer ma logique pour du fonctionnement de la fonctionnalité webmapping
+* Création branche componentWebMap afin de créer component map, vue, etc. 
   
 
 
