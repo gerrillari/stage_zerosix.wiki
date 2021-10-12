@@ -53,10 +53,10 @@
 
 ### Jour 7. Mardi 12 octobre 2021
 
-* Lecture sur Highmaps, VUe (components) et graphQL pour préparer rdv avec Geoffrey
+* Lecture sur Highmaps, Vue (components) et graphQL pour préparer rdv avec Geoffrey
 * Rdv Geoffrey pour explication doutes sur l'organisation du code projet (VueJS), requêtes (graphQL) et lui expliquer ma logique pour du fonctionnement de la fonctionnalité webmapping
 * Création branche componentWebMap afin de créer component map, vue, etc. 
-* Dans new_frontend>src>business>App>children création dossier Map avec index.ts, style.scss, template.html = component qui est au même niveau que Home et Sms, qui hébergera les components displayMap et displayMapFilter
+* Dans new_frontend>src>business>App>children création dossier Map avec index.ts, style.scss, template.html = component qui est au même niveau que Home et Sms, qui hébergera les components displayMap et displayMapFilter. Ca sera une vue à part entière.
 * Dans new_frontend>src>business>components création dossier displayMap  avec index.ts, style.scss, template.html et query.graphql = component qui affichera la carte, il faudra importer le module de highmaps
 * Dans new_frontend>src>business>components création dossier displayMapFilter  avec index.ts, style.scss, template.html et query.graphql = component qui affichera le menu avec les items pour réaliser le filtrage de la data qu'on veut afficher dans la carte
 * Dans new_frontend>zs_graphql>business ajouter un fichier maps_query.py, au même niveau que query.py qui contiendra le resolver (qui est le lien entre le front et le back, c'est la requête niveau backend, en Django qui fera appel à toutes les données dont j'ai besoin pour travailler et ce resolver sera appelé dans nos query de displayMap et displayMapFilter)
