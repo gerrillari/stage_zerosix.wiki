@@ -62,6 +62,15 @@
 * Dans new_frontend>zs_graphql>business ajouter un fichier maps_query.py, au même niveau que query.py qui contiendra le resolver (qui est le lien entre le front et le back, c'est la requête niveau backend, en Django qui fera appel à toutes les données dont j'ai besoin pour travailler et ce resolver sera appelé dans nos query de displayMap et displayMapFilter)
 * [Installation](https://github.com/highcharts/highcharts-vue#loading-maps) du module map dans le component StatsCard qui est dans new_frontend>src>common>components>StatsCard>index.ts : lancement commande `npm i @highcharts/map-collection` et ajout dans index.ts de `import * as HighchartsMapModule from 'highcharts/modules/map'` et appel du module `HighchartsMapModule(Highcharts)`, à voir s'il faudra toucher quelque. Lorsque je voudrai utiliser une carte de Highmaps, j'importerai dans mon component displayMap `import mapData from '@highcharts/map-collection/custom/world.geo.json'` et ferai appel `
 Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou les cartes qui me conviennent ou laisser celle-ci
+* Réalisation tutoriel installation environnement
+
+
+### Jour 8. Mercredi 13 octobre 2021
+
+* Implémentation code : composant Map, displayMap & displayMapFilter (en cours) prenant d'autres composants du projet comme base pour comprendre comment ça marche la strcuture de chaque type de fichier
+* Création tutoriel expliquant l'implémentation du code (en cours)
+* Commenter le code
+* Recherche dans la doc pour les doutes et surtout pour la partie highmaps (displayMap) et pour le boucles for et la partie html pour vueJS (displayMapFilter)
   
 
 
