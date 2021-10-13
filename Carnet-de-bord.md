@@ -71,6 +71,21 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Création tutoriel expliquant l'implémentation du code (en cours)
 * Commenter le code
 * Recherche dans la doc pour les doutes et surtout pour la partie highmaps (displayMap) et pour le boucles for et la partie html pour vueJS (displayMapFilter)
+
+### Jour 9. Jeudi 14 octobre 2021
+
+* Ressortir doutes code & voir code avec Geoffrey
+* Faire partie Routes
+* Finir vue Map & arriver à afficher la page Map sans carte ni data, mais l'afficher tout simplement
+* Que la liaison entre les components soient OK : displayMap et diplayMapFilter avec Map
+* Commenter le code de dsiplayMap et displayMapFilter afin qu'ils affichent qu'un paragraphe, mais au moins pour voir que la liaison et affichage se fait correctement
+* Arriver à requêter toutes les data de Store avec graphQL
+
+### Jour 10. Vendredi 15 octobre 2021
+
+* Réalisation demo Django ORM
+* Créer from scratch une carte avec data dans [https://jsfiddle.net/BlackLabel/q34tue8a/](https://jsfiddle.net/BlackLabel/q34tue8a/) afin de comprendre bien ce dont j'ai vraiment besoin et pas
+* Avancement projet pro
   
 
 
