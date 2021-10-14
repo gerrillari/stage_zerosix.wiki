@@ -82,7 +82,8 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
   * Une fois connecté on pourra requêter notre page : `http://localhost:8091/#/webmap`
 * Que la liaison entre les components soient OK : displayMap et diplayMapFilter avec Map
 * Commenter le code de dsiplayMap et displayMapFilter afin qu'ils affichent qu'un paragraphe, mais au moins pour voir que la liaison et affichage se fait correctement
-* Arriver à requêter toutes les data de Store avec graphQL
+* Faire le design de la vue du component Map
+* Init design de la vue component displayMapFilter
 
 ### Jour 10. Vendredi 15 octobre 2021
 
