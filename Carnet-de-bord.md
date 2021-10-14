@@ -77,6 +77,9 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Ressortir doutes code & voir code avec Geoffrey
 * Faire partie Routes
 * Finir vue Map & arriver à afficher la page Map sans carte ni data, mais l'afficher tout simplement
+  * Afin de voir le résultat des modifs, il faut builder, pour cela on ouvre la console de notre pc et on tape : `workon zerosix` et après `make watch-business` pour lui dire quel projet il faut qu'il build et on laissera notre terminal ouvert
+  * Ensuite on ouvre une URL avec : `http://localhost:8091/#/?__site=06test&__username=adv&__password=adv`
+  * Une fois connecté on pourra requêter notre page : `http://localhost:8091/#/webmap`
 * Que la liaison entre les components soient OK : displayMap et diplayMapFilter avec Map
 * Commenter le code de dsiplayMap et displayMapFilter afin qu'ils affichent qu'un paragraphe, mais au moins pour voir que la liaison et affichage se fait correctement
 * Arriver à requêter toutes les data de Store avec graphQL
