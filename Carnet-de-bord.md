@@ -89,7 +89,21 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 
 * Réalisation demo Django ORM
 * Créer from scratch une carte avec data dans [https://jsfiddle.net/BlackLabel/q34tue8a/](https://jsfiddle.net/BlackLabel/q34tue8a/) afin de comprendre bien ce dont j'ai vraiment besoin et pas
-* Avancement projet pro
+
+### Jour 11. Lundi 18 octobre 2021
+
+* Initialisation des query dans le component DisplayMap comme test : récupérer la data et l'afficher dans la vue
+
+### Jour 12. Mardi 19 octobre 2021
+
+* Continuation des query : travail sur query.graphql, index.ts, template.html, map_query.py
+* Réalisation de la barre de navigation dans le header (commun à toutes les pages) avec 3 icones pour naviguer aux pages : home, grilles tarifaires et carte. Il me manquerai le mettre jolie
+
+### Jour 13. Mercredi 20 octobre 2021
+
+* Finir le template.html afin de dire quelles propriétés afficher
+* Lancement du build des query : `make introspect-graphql` && `make build-graphql` sur le terminal
+* Travail sur l'affichage d'une carte vierge dans Display Map : highmaps
   
 
 
