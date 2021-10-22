@@ -99,10 +99,12 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Continuation des query : travail sur query.graphql, index.ts, template.html, map_query.py
 * Réalisation de la barre de navigation dans le header (commun à toutes les pages) avec 3 icones pour naviguer aux pages : home, grilles tarifaires et carte. Il me manquerai le mettre jolie
 
-### Jour 13. Mercredi 20 octobre 2021
+### Jour 13 et 14 : arret maladie
+
+### Jour 15. Vendredi 22 octobre 2021
 
 * Finir le template.html afin de dire quelles propriétés afficher
-* Lancement du build des query : `make introspect-graphql` && `make build-graphql` sur le terminal
+* Lancement du build des query : `make introspect-graphql` && `make build-graphql` sur le terminal (le serveur doit être lancé en amont)
 * Travail sur l'affichage d'une carte vierge dans Display Map : highmaps
   
 
