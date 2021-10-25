@@ -112,4 +112,5 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Finir le template.html afin de dire quelles propriétés afficher
 * Lancement du build des query : `make introspect-graphql` && `make build-graphql` sur le terminal (le serveur doit être lancé en amont)
 * Travail sur l'affichage d'une carte vierge dans Display Map : highmaps
+* Add `"resolveJsonModule": true` to tsconfig.json to import module with '.json' extension
   
