@@ -103,9 +103,13 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 
 ### Jour 15. Vendredi 22 octobre 2021
 
+* Lancement du build des query : `make introspect-graphql` && `make build-graphql` sur le terminal (le serveur doit être lancé en amont)
+* Travail sur l'affichage d'une carte vierge dans Display Map : highmaps
+* Régler problème de node_module : reinstall tout 
+  
+### Jour 16. Lundi 25 octobre 2021
+
 * Finir le template.html afin de dire quelles propriétés afficher
 * Lancement du build des query : `make introspect-graphql` && `make build-graphql` sur le terminal (le serveur doit être lancé en amont)
 * Travail sur l'affichage d'une carte vierge dans Display Map : highmaps
   
-
-
