@@ -114,3 +114,6 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Travail sur l'affichage d'une carte vierge dans Display Map : highmaps
 * Add `"resolveJsonModule": true` to tsconfig.json to import module with '.json' extension
   
+### Jour 17. Mardi 26 octobre 2021
+
+* Install à la mano "@highcharts/map-collection": "1.1.3", dans le fichier package.json afin que la machine sache où aller chopper les map collection
