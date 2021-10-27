@@ -118,3 +118,11 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 
 * Install à la mano "@highcharts/map-collection": "1.1.3", dans le fichier package.json afin que la machine sache où aller chopper les map collection
 * Faire un `make clean-front` et relancer le `make watch-business` lorsqu'on fait des modifs "importantes" dans le code
+* Réunion Geoffrey et Joris sur l'avancement de la mission + priorités : faire resolver coordinates_for_maps pour créer coordonnées ['lat','long'] et pas ['lat,long'] + modifier query avec l'ajout du resolver et getAll de toute la data + Afficher carte avec tous les points (sans filtre)
+* Dans un deuxième temps : choix custom menu pour filtrer depuis le front (datajs)
+* Geoofrey va regarder la partie d'afficher la carte, car par rapport à la structure du projet il faut modifier le code pour que cela fonctionne et cela va au delà de mes compétences vs le temps que j'ai
+
+### Jour 18. Mercredi 27 octobre 2021
+
+* Faire en sorte que le resolver coordinates_for_maps renvoie les coordonnées en float et lat-long
+* Dans displayMap : async fetchData() rajouter l'import de la data (push)
