@@ -137,4 +137,10 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Exploration des [clusters](https://www.highcharts.com/demo/maps/marker-clusters)
 * MaJ de Highcharts pour pouvoir utiliser les clusters [le pourquoi](https://stackoverflow.com/questions/62299203/react-highcharts-cannot-use-marker-clusters)
 * La Maj avec la dernière version. Il a fallu faire des modifications dans le code afin que highcharts fonctionne
-* Version 9.3.0 mais avec des bugs (trop récente) -> 9.2.2 ça marche correct, on peut afficher les clusters
+* Version 9.3.0 mais avec des bugs (trop récente) -> 9.2.2 ça marche correct, on peut afficher les clusters, on reste avec celle-là
+
+### Jour 20. Vendredi 29 octobre 2021
+
+* Ajouter des nouvelles données en attendant la BDD à utiliser
+* Config des clusters : zoom pour afficher la data qui est très proche
+* Init partie filtres
