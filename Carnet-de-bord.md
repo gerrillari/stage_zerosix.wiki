@@ -126,3 +126,12 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 
 * Faire en sorte que le resolver coordinates_for_maps renvoie les coordonnées en float et lat-long
 * Dans displayMap : async fetchData() rajouter l'import de la data (push)
+* Install [Proj4js library](https://assets.highcharts.com/errors/21/) afin d'afficher des points dans la carte
+
+###Jour 19. Jeudi 28 octobre 2021
+
+* Resolver fini
+* Query fini
+* Import data dans index.ts fini
+* Carte avec la data affichée
+* Exploration des [clusters](https://www.highcharts.com/demo/maps/marker-clusters)
