@@ -128,7 +128,7 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Dans displayMap : async fetchData() rajouter l'import de la data (push)
 * Install [Proj4js library](https://assets.highcharts.com/errors/21/) afin d'afficher des points dans la carte
 
-###Jour 19. Jeudi 28 octobre 2021
+### Jour 19. Jeudi 28 octobre 2021
 
 * Resolver fini
 * Query fini
