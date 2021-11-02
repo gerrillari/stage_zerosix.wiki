@@ -149,3 +149,4 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 ### Jour 21. Lundi 2 novembre 2021
 
 * Config clusters : faire en sorte que le niveau de zoom soit plus précis, car sinon il y a des points qui restent groupés car niveau de zoom pas suffisant 
+* Habiliter zoom avec souris lors du hover sur la carte
