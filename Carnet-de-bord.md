@@ -145,3 +145,7 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Config des clusters : zoom pour afficher la data qui est très proche
 * Init partie filtres
 * Connexion database pour jouer avec plus de data. Pour cela dans le shell avoir ssh d'installé `sudo apt install openssh-server` `sudo apt install openssh-client` `sudo service ssh status`, dans vs code aller dans zs_api>0001_initial.py, commenter ligne 16-31 et dans le shell lancer `make resetdb dump=/home/tamara/db-prod-20211021` il va reset la db et la remplacer par db-prod-20211021, une fois ceci fait (20min) on décommente le code et on peut utiliser la nouvelle db
+
+### Jour 21. Lundi 2 novembre 2021
+
+* Config clusters : faire en sorte que le niveau de zoom soit plus précis, car sinon il y a des points qui restent groupés car niveau de zoom pas suffisant 
