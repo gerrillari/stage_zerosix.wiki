@@ -146,13 +146,18 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Init partie filtres
 * Connexion database pour jouer avec plus de data. Pour cela dans le shell avoir ssh d'installé `sudo apt install openssh-server` `sudo apt install openssh-client` `sudo service ssh status`, dans vs code aller dans zs_api>0001_initial.py, commenter ligne 16-31 et dans le shell lancer `make resetdb dump=/home/tamara/db-prod-20211021` il va reset la db et la remplacer par db-prod-20211021, une fois ceci fait (20min) on décommente le code et on peut utiliser la nouvelle db
 
-### Jour 21. Lundi 2 novembre 2021
+### Jour 21. Mardi 2 novembre 2021
 
 * Initialisation Filtres : query.graphql, map_query.py, index.ts, template.html (faite pour les éditeurs de logiciel)
 * Exploration de Config clusters : faire en sorte que le niveau de zoom soit plus précis, car sinon il y a des points qui restent groupés car niveau de zoom pas suffisant + Habiliter zoom avec souris lors du hover sur la carte
 
-### Jour 22. Mardi 3 novembre 2021
+### Jour 22. Mercredi 3 novembre 2021
 
-* Config clusters : faire en sorte que le niveau de zoom soit plus précis, car sinon il y a des points qui restent groupés car niveau de zoom pas suffisant 
-* Habiliter zoom avec souris lors du hover sur la carte
+* Config clusters : faire en sorte que le niveau de zoom soit plus précis, car sinon il y a des points qui restent groupés car niveau de zoom pas suffisant  => test fait mais pas trouvé encore
+* Habiliter zoom avec souris lors du hover sur la carte => test fait mais pas trouvé encore
 * Fond de carte avec les rues : explorer OSM, GoogleMaps, Mapbox : [possible piste](https://stackoverflow.com/questions/35267560/highcharts-on-top-of-google-map)
+* Continuation filtres : réalisation partie html avec les multiselect + index.ts afin que cela fonctionne => integration, salesrep, buying
+
+### Jour 23. Jeudi 4 novembre 2021
+
+* Filtres : ataquer industry + liaison quand à la data à afficher entre displayMapFilter & Map Component + Map Component & DisplayMap
