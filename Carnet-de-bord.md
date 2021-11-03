@@ -155,4 +155,4 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 
 * Config clusters : faire en sorte que le niveau de zoom soit plus précis, car sinon il y a des points qui restent groupés car niveau de zoom pas suffisant 
 * Habiliter zoom avec souris lors du hover sur la carte
-* Fond de carte avec les rues : explorer OSM, GoogleMaps, Mapbox
+* Fond de carte avec les rues : explorer OSM, GoogleMaps, Mapbox : [possible piste](https://stackoverflow.com/questions/35267560/highcharts-on-top-of-google-map)
