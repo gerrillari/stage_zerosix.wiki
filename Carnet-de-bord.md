@@ -161,3 +161,7 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 ### Jour 23. Jeudi 4 novembre 2021
 
 * Filtres : ataquer industry + liaison quand à la data à afficher entre displayMapFilter & Map Component + Map Component & DisplayMap
+
+### Jour 24. Vendredi 5 novembre 2021
+
+* DisplayMap : boucle + condition IF pour remplir data avec les filtres et passer ça à Highmaps afin d'afficher la data filtrée
