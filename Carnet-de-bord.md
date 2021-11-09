@@ -170,3 +170,12 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 
 * DisplayMap : boucle + condition IF pour remplir data avec les filtres et passer ça à Highmaps afin d'afficher la data filtrée
 * Rédaction soutenance de stage
+
+### Jour 26. Mardi 9 novembre 2021
+
+* Je suis arrivée à filtrer et afficher la data dans la carte
+
+
+### Jour 27. Mercredi 10 novembre 2021
+
+* Voir de faire la boucle + if avec le reduce afin de régler quelques bugs et pour simplifier la boucle aussi, itérer sur chaque store et dès qu'un des filtres il ne l'a pas, un fait un break et on passe au suivant store, s'il a tous les filtres, on l'accumule dans un tableau vide
