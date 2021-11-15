@@ -179,3 +179,12 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 ### Jour 27. Mercredi 10 novembre 2021
 
 * Voir de faire la boucle + if avec le reduce afin de régler quelques bugs et pour simplifier la boucle aussi, itérer sur chaque store et dès qu'un des filtres il ne l'a pas, un fait un break et on passe au suivant store, s'il a tous les filtres, on l'accumule dans un tableau vide
+
+### Jour 28. Vendredi 12 novembre 2021
+
+* Boucle + if remplacé par reduce + includes pour faire le code plus simple
+
+### Jour 29. Lundi 15 novembre 2021
+
+* Solution à changer les filtres et que la data s'affiche correctement : enlever le this.dataCopyCoordinates = data dans displayMap, et modifier le data: data dans la config de Highcharts, de cette façon il ne remplacera pas la data avec la dernière requête
+* Faire fonctionner le bouton annuler = déselection des filtres
