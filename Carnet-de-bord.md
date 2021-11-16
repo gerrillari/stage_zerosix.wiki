@@ -188,3 +188,19 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 
 * Solution à changer les filtres et que la data s'affiche correctement : enlever le this.dataCopyCoordinates = data dans displayMap, et modifier le data: data dans la config de Highcharts, de cette façon il ne remplacera pas la data avec la dernière requête
 * Faire fonctionner le bouton annuler = déselection des filtres
+
+### Jour 30. Mardi 16 novembre 2021
+
+* Solution à afficher tous les établissements, avant c'était limité à 100. 
+`# Resolver pour récupérer les coordonées en 2 éléments : lat & long
+    coordinates_for_maps = graphene.List(graphene.Float)  # une liste de float
+    def resolve_coordinates_for_maps(self, infos, **kwargs):
+        coordinates_data = []  # on déclare une variable avec une liste vide
+        if self.coordinates and **self.coordinates.count(",") == 1:**  # si coordinates existe
+            y, x = self.coordinates.split(',')  # on fait un split et on stocke les 2 valeurs dans y & x
+            lat = float(y)  # on converti à float
+            long = float(x)
+            coordinates_data = [lat, long]  # on stocke ces 2 éléments dans notre liste vide
+        return coordinates_data  # on retourne notre variable`
+* Solution au bouton Annuler, il fallait juste mettre  les models comme une table vide et réutiliser le même emit que le bouton Valider
+* Mettre à propre le code niveau commentaires et etc.
