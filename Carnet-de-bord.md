@@ -205,3 +205,4 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
 * Solution à [limite points par highcharts ](https://assets.highcharts.com/errors/12/)
 * Solution au bouton Annuler, il fallait juste mettre  les models comme une table vide et réutiliser le même emit que le bouton Valider
 * Mettre à propre le code niveau commentaires et etc.
+* Fini design barre nav :  bouttons à gauche, même couleur que business
