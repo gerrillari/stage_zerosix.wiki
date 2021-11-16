@@ -202,5 +202,6 @@ Highcharts.maps['myMapName'] = mapData` au lieu de world.geo.json utiliser la ou
             long = float(x)
             coordinates_data = [lat, long]  # on stocke ces 2 éléments dans notre liste vide
         return coordinates_data  # on retourne notre variable`
+* Solution à [limite points par highcharts ](https://assets.highcharts.com/errors/12/)
 * Solution au bouton Annuler, il fallait juste mettre  les models comme une table vide et réutiliser le même emit que le bouton Valider
 * Mettre à propre le code niveau commentaires et etc.
