@@ -3,3 +3,9 @@
 * Commande pour compiler le .po en .mo : python3 manage.py compilemessages --settings=mob.settings.dev
 
 * Commande pour build les i18n : make build-i18n
+
+
+
+
+* Problème migration : `make migrate`
+* Problème packages: make build-all-dev , make introspect-graphql , make build-graphql, 
