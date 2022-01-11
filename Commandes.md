@@ -9,3 +9,8 @@
 
 * Problème migration : `make migrate`
 * Problème packages: make build-all-dev , make introspect-graphql , make build-graphql, 
+
+
+
+* Install gettext : sudo apt-get install gettext
+* Changement django.po afin de recréer fichier avec les trads: python manage.py compilemessages --settings=mob.settings.dev
